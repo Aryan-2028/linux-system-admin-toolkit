@@ -44,8 +44,8 @@ do
            
 
         4)
-            echo "Network diagnostics module is under development."
-            ;;
+    "$SCRIPT_DIR/network_check.sh"
+    ;;
 
         5)
             echo "Exiting Linux System Admin Toolkit..."
