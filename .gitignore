@@ -1,0 +1,15 @@
+nano .gitignore# Logs
+logs/
+*.log
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
+# Environment files
+.env
+
+# Generated reports
+reports/*
+!reports/.gitkeep
