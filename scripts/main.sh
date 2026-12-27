@@ -39,8 +39,9 @@ do
     	    "$SCRIPT_DIR/resource_monitor.sh"
             ;;
         3)
-            echo "Process monitoring module is under development."
+            "$SCRIPT_DIR/process_monitor.sh"
             ;;
+           
 
         4)
             echo "Network diagnostics module is under development."
