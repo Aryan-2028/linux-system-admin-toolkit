@@ -14,7 +14,7 @@ show_menu() {
     echo "========================================"
 
     echo "1. System Information"
-    echo "2. Resource Monitoring (Coming Soon)"
+    echo "2. Resource Monitoring"
     echo "3. Process Monitoring (Coming Soon)"
     echo "4. Network Diagnostics (Coming Soon)"
     echo "5. Exit"
@@ -35,10 +35,9 @@ do
             "$SCRIPT_DIR/system_info.sh"
             ;;
 
-        2)
-            echo "Resource monitoring module is under development."
+	2)
+    	    "$SCRIPT_DIR/resource_monitor.sh"
             ;;
-
         3)
             echo "Process monitoring module is under development."
             ;;
