@@ -15,9 +15,10 @@ show_menu() {
 
     echo "1. System Information"
     echo "2. Resource Monitoring"
-    echo "3. Process Monitoring (Coming Soon)"
-    echo "4. Network Diagnostics (Coming Soon)"
-    echo "5. Exit"
+    echo "3. Process Monitoring "
+    echo "4. Network Diagnostics "
+    echo "5. Audit Diagnostics"
+    echo "6. Exit"
 
     echo "========================================"
 }
@@ -48,10 +49,12 @@ do
     ;;
 
         5)
-            echo "Exiting Linux System Admin Toolkit..."
-            exit 0
-            ;;
-
+    "$SCRIPT_DIR/user_audit.sh"
+    ;;
+6)
+    echo "Exiting Linux System Admin Toolkit..."
+    exit 0
+    ;;
         *)
             echo "Invalid choice. Please try again."
             ;;
@@ -59,4 +62,4 @@ do
     esac
 
 done
-
+x
