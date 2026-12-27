@@ -18,7 +18,8 @@ show_menu() {
     echo "3. Process Monitoring "
     echo "4. Network Diagnostics "
     echo "5. Audit Diagnostics"
-    echo "6. Exit"
+    echo "6. Log Analysis"
+echo "7. Exit"
 
     echo "========================================"
 }
@@ -52,6 +53,10 @@ do
     "$SCRIPT_DIR/user_audit.sh"
     ;;
 6)
+    "$SCRIPT_DIR/log_analyzer.sh"
+    ;;
+
+7)
     echo "Exiting Linux System Admin Toolkit..."
     exit 0
     ;;
